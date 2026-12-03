@@ -1,0 +1,8 @@
+__pycache__/
+results/dev/
+build/
+install/
+log/
+*.egg-info/
+.DS_Store
+team/
